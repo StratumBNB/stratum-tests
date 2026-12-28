@@ -1,0 +1,429 @@
+{
+ "chainId": 97,
+ "vault": "0xe1abD3864F4e6996f72bC49B7386f148d6290568",
+ "token": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+ "users": {
+  "alice": "0xfBaC3E4405B7b8588858567180b56a9455660e75",
+  "bob": "0x7D001ae05b3a240Ab0959a080dc973Cd0Bb57382"
+ },
+ "contracts": [
+  {
+   "name": "StratumVault",
+   "address": "0xe1abD3864F4e6996f72bC49B7386f148d6290568",
+   "codeBytes": 23992,
+   "codeSha256": "bca2a2a6ce68d0613a1700942b503e6f8dcb4ee2d4d6f2af84a191a47474752b"
+  },
+  {
+   "name": "VaultHonkVerifierOpt",
+   "address": "0x036d529736Cd3613eAF0393b78bb90fa27069040",
+   "codeBytes": 21167,
+   "codeSha256": "fa10114aaa611d96d3240e6d84a2b92ef09e31bd455fe46c6a27772267425211"
+  },
+  {
+   "name": "VaultHonkVerifier",
+   "address": "0xB0DF2d45a1046a4D39a22Fe44805B0BE99Ad5aA9",
+   "codeBytes": 19321,
+   "codeSha256": "7e7c7f6ab4accb1a53ccee2f7108998844dda074aa5094f7343da0cde30ed9cb"
+  },
+  {
+   "name": "VaultSwapAdapter",
+   "address": "0x093922EA291C742E11D9C99f970CA25AF6f8564F",
+   "codeBytes": 8194,
+   "codeSha256": "fb090fc9f980c5ba3faef9fcef8d258022d45c45ad77774ef154bb8a1497f0b2"
+  },
+  {
+   "name": "TicketSwapAdapter",
+   "address": "0x73fDd035838F8C893952647161D9f33C360FE221",
+   "codeBytes": 13549,
+   "codeSha256": "76ad31c04e84be0dbd14f73a20b8a945b1cd81b09be135d88f0c5d1f3cdd0f64"
+  },
+  {
+   "name": "SessionFundingAdapter",
+   "address": "0xb785e9f8225CE3fBf51bBf6A4799E3AaD18d1CBb",
+   "codeBytes": 2105,
+   "codeSha256": "ded9520634e5eafcce70f2bc46a8c02b63cf98e7dce896cc4ae960454e6e069b"
+  },
+  {
+   "name": "AsterFundingAdapter",
+   "address": "0xFff2FcfcC9E9834c63e460Ed659E8E88d724F30c",
+   "codeBytes": 3545,
+   "codeSha256": "ccd30dec2a0112290ef816be4e0d727564347cb55c14e7935dde10c6273717bb"
+  },
+  {
+   "name": "OpenTokenVerifier",
+   "address": "0x142F74c35f5C8342CC3C3F6412fE75BB4e211008",
+   "codeBytes": 2600,
+   "codeSha256": "069afb576e130b9ae7c4091f4e4c645ab1ebf78b7b9d03edf7ced0da0cad161d"
+  },
+  {
+   "name": "OpenFourRouter",
+   "address": "0x66a1F53090169A6ab4F958c5d8518e9D4b0aaa78",
+   "codeBytes": 3679,
+   "codeSha256": "4dd77ee55176cfedfe8a965918888bcee3d900d2be354f6b7a7a162da6e4268e"
+  },
+  {
+   "name": "StratumV3Quoter",
+   "address": "0xe04631a44aC2EDb3a48ED47C9fd7Df49A03ef4e5",
+   "codeBytes": 2566,
+   "codeSha256": "6bc73eb85447247d346d8d03017b41ce07c08baa8aad56eada3341ec6a63e89e"
+  },
+  {
+   "name": "StratumRegistry",
+   "address": "0xeFA21268F26b07DA46cBB3B55c283D9524457298",
+   "codeBytes": 1238,
+   "codeSha256": "636b1ffb7017b45724c0c087f867b7fcd5ee3db25370944a29fc8095d70a973c"
+  },
+  {
+   "name": "StratumRegistryV2",
+   "address": "0x9c680d7A3eE66c6Fa66ec224fa316Fa951769283",
+   "codeBytes": 1994,
+   "codeSha256": "9336fc671f29c494329f55c0ff4de7e2ae766ae5ee237f13be7e5643ca619a17"
+  },
+  {
+   "name": "Test USDT",
+   "address": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+   "codeBytes": 2666,
+   "codeSha256": "0e6c06db2af3c2d73b0651fd92af03323ea40bd6181a56fb0fbde41f320d456a"
+  }
+ ],
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Public deposit of 300 test USDT",
+   "seconds": 3.4,
+   "txs": [
+    {
+     "what": "deposit",
+     "hash": "0xdd81e45430dda996f4ea0834f1739be2a39e728e75b5783d17812793cfac9b97",
+     "status": "success",
+     "block": 150838995,
+     "time": "2026-12-27T02:31:21.000Z",
+     "from": "0xfbac3e4405b7b8588858567180b56a9455660e75",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 1260035,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "the wallet finds its note of 300 USDT"
+  },
+  {
+   "id": "F2",
+   "title": "Public deposit of 0.0024 BNB (wrapped), used to pay relayer fees",
+   "seconds": 6.3,
+   "txs": [
+    {
+     "what": "deposit",
+     "hash": "0x33f382078a8d79d91aa36e3168cd5872f609d814c14b726b6e57ace8f88f4f3a",
+     "status": "success",
+     "block": 150839006,
+     "time": "2026-12-27T02:31:26.000Z",
+     "from": "0xfbac3e4405b7b8588858567180b56a9455660e75",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 1256936,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "private balance 0.0024 WBNB"
+  },
+  {
+   "id": "F3",
+   "title": "Private transfer of 25 test USDT from Alice to Bob",
+   "seconds": 7.6,
+   "txs": [
+    {
+     "what": "private transfer",
+     "hash": "0x23e4d697d1151f0d86d607f4c1199db1ebcfc6f2bc3095d0121da273b63b4a54",
+     "status": "success",
+     "block": 150839021,
+     "time": "2026-12-27T02:31:33.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 3289090,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "Bob's wallet received exactly 25 USDT; the transaction names neither Bob nor the token nor the amount",
+   "publicView": {
+    "recipient": "0x0000000000000000000000000000000000000000",
+    "extAmount": "0",
+    "token": "0x0000000000000000000000000000000000000000",
+    "relayerFee": "0",
+    "gasToken": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "gasFee": "500000000000000",
+    "ciphertextBytes": [
+     1224,
+     1224,
+     1224
+    ]
+   }
+  },
+  {
+   "id": "F4",
+   "title": "Hybrid note round trip (ML-KEM-768 + X25519) on the ciphertexts of F3",
+   "seconds": 0.2,
+   "txs": [
+    {
+     "what": "same transaction as F3",
+     "hash": "0x23e4d697d1151f0d86d607f4c1199db1ebcfc6f2bc3095d0121da273b63b4a54",
+     "status": "success",
+     "block": 150839021,
+     "time": "2026-12-27T02:31:33.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 3289090,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "three ciphertexts of 1224 bytes; Bob opens one of them, and only with both secret keys",
+   "decryption": {
+    "bobOpensWithBothKeys": true,
+    "x25519KeyAlone": false,
+    "rightX25519WrongMlKem": false,
+    "wrongX25519RightMlKem": false,
+    "changedMlKemCiphertext": false
+   }
+  },
+  {
+   "id": "F5",
+   "title": "Private swap of 60 test USDT to a test token on PancakeSwap",
+   "seconds": 4.5,
+   "txs": [
+    {
+     "what": "private swap",
+     "hash": "0x57c13ce911d459e0fffa55e8f007f86cab8dd634148541474afcf2a018ad455d",
+     "status": "success",
+     "block": 150839804,
+     "time": "2026-12-27T02:37:26.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 4497272,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "received 5969.323258505021754278 TFROG as a private note (quoted 5969.323258505021754278)",
+   "publicView": {
+    "recipient": "0x093922EA291C742E11D9C99f970CA25AF6f8564F",
+    "extAmount": "-60000000000000000000",
+    "token": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+    "relayerFee": "0",
+    "gasToken": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "gasFee": "1000000000000000",
+    "ciphertextBytes": [
+     1224,
+     1224,
+     1224
+    ]
+   }
+  },
+  {
+   "id": "F6",
+   "title": "Partial withdrawal of 40 test USDT to a new address",
+   "seconds": 2.4,
+   "txs": [
+    {
+     "what": "withdrawal",
+     "hash": "0xb52a3eba815edc16b7575f57f44080d33e3c7c42ac42ee8b4aa4af8f6f8a6830",
+     "status": "success",
+     "block": 150839812,
+     "time": "2026-12-27T02:37:29.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 3434144,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "the recipient got 39.88 USDT (40 less the 0.3% fee), the treasury address got 0.12; 175 USDT stay private",
+   "publicView": {
+    "recipient": "0xB9215f735B51680819d1b2194A51C12F9d22fECa",
+    "extAmount": "-40000000000000000000",
+    "token": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+    "relayerFee": "0",
+    "gasToken": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "gasFee": "500000000000000",
+    "ciphertextBytes": [
+     1224,
+     1224,
+     1224
+    ]
+   },
+   "received": "39880000000000000000"
+  },
+  {
+   "id": "F7",
+   "title": "Registration of @demo_4764be3f by Bob",
+   "seconds": 5.7,
+   "txs": [
+    {
+     "what": "register the name",
+     "hash": "0x8580d72bcf1c9e7efa8927bb1e674392d22f70d93d8a1301771bc9c331490d2f",
+     "status": "success",
+     "block": 150839829,
+     "time": "2026-12-27T02:37:37.000Z",
+     "from": "0x7d001ae05b3a240ab0959a080dc973cd0bb57382",
+     "to": "0xefa21268f26b07da46cbb3b55c283d9524457298",
+     "gasUsed": 96385,
+     "gasPriceWei": "100000000"
+    },
+    {
+     "what": "set the ML-KEM key hash",
+     "hash": "0x02bc1b0ff3b9c751267258489bedbe313f26b97044855c36b0fbf00a8cc5686e",
+     "status": "success",
+     "block": 150839837,
+     "time": "2026-12-27T02:37:41.000Z",
+     "from": "0x7d001ae05b3a240ab0959a080dc973cd0bb57382",
+     "to": "0x9c680d7a3ee66c6fa66ec224fa316fa951769283",
+     "gasUsed": 80390,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "the name resolves to Bob's private keys"
+  },
+  {
+   "id": "F8",
+   "title": "Private payment of 10 test USDT to @demo_4764be3f",
+   "seconds": 6.6,
+   "txs": [
+    {
+     "what": "private transfer",
+     "hash": "0x6bf15d0a8f528ecc5489766808e0b4ce6470e6497b32ab0ffb349d9874aa6ae4",
+     "status": "success",
+     "block": 150839847,
+     "time": "2026-12-27T02:37:45.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 3300086,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "Bob's wallet received exactly 10 USDT",
+   "publicView": {
+    "recipient": "0x0000000000000000000000000000000000000000",
+    "extAmount": "0",
+    "token": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+    "relayerFee": "300000000000000000",
+    "gasToken": "0x0000000000000000000000000000000000000000",
+    "gasFee": "0",
+    "ciphertextBytes": [
+     1224,
+     1224,
+     1224
+    ]
+   }
+  },
+  {
+   "id": "F9",
+   "title": "Full withdrawal of Bob's private balance",
+   "seconds": 2.8,
+   "txs": [
+    {
+     "what": "withdrawal",
+     "hash": "0x1c9d913375cb848c7391ded0e3d16abbed4b9837d9eaee5e670bec3e3c3d7db2",
+     "status": "success",
+     "block": 150839865,
+     "time": "2026-12-27T02:37:53.000Z",
+     "from": "0x27debd7708824a9c20e9ab91746a2797e29920d6",
+     "to": "0xe1abd3864f4e6996f72bc49b7386f148d6290568",
+     "gasUsed": 3374059,
+     "gasPriceWei": "100000000"
+    }
+   ],
+   "result": "private balance 35 -> 0 USDT; relayer fee 0.3 USDT, the recipient got 34.5959",
+   "publicView": {
+    "recipient": "0x37e4524249Bcf8b4EC174141eA1858605B6f197E",
+    "extAmount": "-34700000000000000000",
+    "token": "0x018639cefa1c1f3BF920CdB5C552d7EAAA61c801",
+    "relayerFee": "300000000000000000",
+    "gasToken": "0x0000000000000000000000000000000000000000",
+    "gasFee": "0",
+    "ciphertextBytes": [
+     1224,
+     1224,
+     1224
+    ]
+   },
+   "received": "34595900000000000000"
+  }
+ ],
+ "control": "the unchanged withdrawal of 1 USDT passes eth_call (it was never sent)",
+ "negative": [
+  {
+   "id": "N1",
+   "title": "Reused nullifier: the calldata of F3 sent again",
+   "reason": "Input is already spent",
+   "tx": {
+    "hash": "0x2a2e28e19825fab2c3f0d4426bbaa235114267357c6fc0ddf9d95beaa9a5fadb",
+    "status": "reverted",
+    "block": 150839878,
+    "gasUsed": 490730
+   }
+  },
+  {
+   "id": "N2",
+   "title": "One hex digit of the proof changed",
+   "reason": "Invalid transaction proof",
+   "tx": {
+    "hash": "0x87294a97035ef665936ae9772f14bc7c226320d15762b2fc3b4c2d449f75722d",
+    "status": "reverted",
+    "block": 150839889,
+    "gasUsed": 674915
+   }
+  },
+  {
+   "id": "N3",
+   "title": "Recipient changed",
+   "reason": "Incorrect external data hash",
+   "tx": {
+    "hash": "0x0b98b1d69a43d327da754085b56b220efc6dff5ba71ff5cca928eb77ac92c4a6",
+    "status": "reverted",
+    "block": 150839900,
+    "gasUsed": 491870
+   }
+  },
+  {
+   "id": "N4",
+   "title": "Recipient changed and the hash recomputed for it",
+   "reason": "Invalid transaction proof",
+   "method": "eth_call"
+  },
+  {
+   "id": "N5",
+   "title": "Relayer fee changed",
+   "reason": "Incorrect external data hash",
+   "method": "eth_call"
+  },
+  {
+   "id": "N6",
+   "title": "Relayer fee changed, hash and public amount recomputed",
+   "reason": "Invalid transaction proof",
+   "method": "eth_call"
+  },
+  {
+   "id": "N7",
+   "title": "Valid proof made for chain id 56",
+   "reason": "Incorrect external data hash",
+   "tx": {
+    "hash": "0x9595611a5bcfafa4f1f6d20803d83790f1e5465c4e3ebddf1e25c65d36250e8b",
+    "status": "reverted",
+    "block": 150839914,
+    "gasUsed": 492230
+   }
+  },
+  {
+   "id": "N8",
+   "title": "Proof made for chain id 56 with the hash replaced by the chain 97 one",
+   "reason": "Invalid transaction proof",
+   "method": "eth_call"
+  },
+  {
+   "id": "N9",
+   "title": "Deposit of 50,001 USDT (the limit is 50,000)",
+   "reason": "amount above maxDeposit",
+   "tx": {
+    "hash": "0x7d9809834944eaeb9cb6219b79bada12e4cb4d12ee66471b360acce1962fa726",
+    "status": "reverted",
+    "block": 150839928,
+    "gasUsed": 64240
+   }
+  }
+ ]
+}

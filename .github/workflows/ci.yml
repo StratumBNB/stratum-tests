@@ -1,0 +1,31 @@
+name: check the run, test
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 7 * * 1" # weekly: the run is checked against the chain again even without new commits
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the testnet run against the chain
+        run: node testnet/verify-testnet.mjs
+      - name: Note encryption and NIST vectors
+        working-directory: note-encryption
+        run: npm install --no-audit --no-fund && npm test
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.9.0
+      - name: Proof verifier on real proofs
+        working-directory: testnet/proof-verifier
+        run: forge test
