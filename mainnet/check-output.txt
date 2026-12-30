@@ -1,0 +1,104 @@
+BNB Chain mainnet. All transactions were made by the Stratum team to test the product.
+
+Chain and contracts
+ok     chain id is 56
+ok     0x74e4Eeb7942318e678de726085fa85821A8D8c9b StratumVault: 23992 bytes of code, as recorded
+ok     0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5 VaultHonkVerifierOpt: 21167 bytes of code, as recorded
+ok     0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a VaultSwapAdapter: 8194 bytes of code, as recorded
+ok     0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0 FlapRouter: 3398 bytes of code, as recorded
+
+P1  Make 2.5 USDT private
+       https://bscscan.com/tx/0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be
+ok     in block 142264311, 2026-12-29 23:32:14 UTC, gas 1233966, sent to the vault
+ok     public: the sender 0x3440ef6bfd4b546c2d14b246f6d4a103eda8b93f, the token USDT, the amount 2.5
+ok     the new private note is one ciphertext of 1,224 bytes
+
+P2  Make 1 USDT private
+       https://bscscan.com/tx/0x304eaaf67158ba863fdb0e5d56bfb67c0178ac89f4530a9e68f6ad184d56d1ee
+ok     in block 142354325, 2026-12-30 10:47:36 UTC, gas 1243198, sent to the vault
+ok     public: the sender 0x3440ef6bfd4b546c2d14b246f6d4a103eda8b93f, the token USDT, the amount 1
+ok     the new private note is one ciphertext of 1,224 bytes
+
+T1  Private transfer of 1 USDT
+       https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374
+ok     in block 142272938, 2026-12-30 00:36:58 UTC, gas 3266515, sent to the vault
+ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
+ok     public: the network fee, 0.0002 BNB, paid by the vault from a private note
+ok     the fields for recipient, token and amount are empty
+ok     no token moved except the network fee
+ok     not in the transaction or its events: the token (USDT) and the amount (1)
+ok     not in the transaction or its events: the test wallet's public address
+ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
+ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
+ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+
+T2  Private transfer of 0.5 USDT
+       https://bscscan.com/tx/0xe9187c758712e18e9139c6f8819d73d974745e496b53a65207c88c09e53dd600
+ok     in block 142354980, 2026-12-30 10:52:31 UTC, gas 3248336, sent to the vault
+ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
+ok     public: the network fee, 0.0002 BNB, paid by the vault from a private note
+ok     the fields for recipient, token and amount are empty
+ok     no token moved except the network fee
+ok     not in the transaction or its events: the token (USDT) and the amount (0.5)
+ok     not in the transaction or its events: the test wallet's public address
+ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
+ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
+ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+
+S1  Private swap of 1 USDT to BNB
+       https://bscscan.com/tx/0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc
+ok     in block 142272948, 2026-12-30 00:37:02 UTC, gas 4501065, sent to the vault
+ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
+ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
+ok     public: 1 USDT went from the vault to the swap contract
+ok     public: 0.002180501817516653 WBNB came back into the vault
+ok     the result is a new private note, encrypted like the other three
+ok     not in the transaction or its events: the test wallet's public address
+ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
+ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
+ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+
+S2  Private swap of 0.3 UNI to USDT
+       https://bscscan.com/tx/0x4dd2ab90697c6c2c0c05aa61e66e3fd6e6ded4fe19b8256b17ece960b053eecd
+ok     in block 142354943, 2026-12-30 10:52:14 UTC, gas 4605870, sent to the vault
+ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
+ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
+ok     public: 0.3 UNI went from the vault to the swap contract
+ok     public: 1.387770346675543007 USDT came back into the vault
+ok     the result is a new private note, encrypted like the other three
+ok     not in the transaction or its events: the test wallet's public address
+ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
+ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
+ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+
+M1  Private buy of a meme token on the Flap curve for 0.001 BNB
+       https://bscscan.com/tx/0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40
+ok     in block 142264337, 2026-12-29 23:32:26 UTC, gas 4782844, sent to the vault
+ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
+ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
+ok     public: 0.001 WBNB went from the vault to the swap contract
+ok     public: 171922.012643369205141624 PSAIL came back into the vault
+ok     public: the trade went through the Flap curve 0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0
+ok     the result is a new private note, encrypted like the other three
+ok     not in the transaction or its events: the test wallet's public address
+ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
+ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
+ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+
+Inside one private transfer: T1, 0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374
+ok     12,644 bytes of calldata, the three ciphertexts start at bytes 8,804, 10,084, 11,364
+ok     the layout is the one in note-encryption/src: 1 + 32 + 1,088 + 87 + 16 = 1,224 bytes
+       ciphertext 1 of 3:
+       bytes    0 to 0     version                    02
+       bytes    1 to 32    X25519 public key          d540f9c7...ba8006
+       bytes   33 to 1120  ML-KEM-768 ciphertext      c09e4a97...f699e8
+       bytes 1121 to 1207  encrypted note             6416d6a6...713228
+       bytes 1208 to 1223  authentication tag         7f3d341c...83960f
+ok     each part is the one recorded in results.json
+
+The quantum-resistant part of all 20 notes
+ok     20 ciphertexts, all 1,224 bytes long, all version 2: a payment and change look the same
+ok     X25519 part: 20 different keys, each one a point of Curve25519
+ok     ML-KEM-768 part: the 1,088 bytes fit the rounding of FIPS 203 about 10^55 times better than random bytes
+
+68 checks passed, 0 failed

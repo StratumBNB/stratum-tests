@@ -1,0 +1,176 @@
+{
+ "chainId": 56,
+ "vault": "0x74e4Eeb7942318e678de726085fa85821A8D8c9b",
+ "swapAdapter": "0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a",
+ "relayer": "0x9DB0bD5FA1cc3A681CF967Db125eFC979a8779E2",
+ "testWallet": "0x3440eF6BFD4B546C2d14B246f6D4a103EdA8b93F",
+ "token": {
+  "USDT": "0x55d398326f99059fF775485246999027B3197955",
+  "WBNB": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+  "UNI": "0xBf5140A22578168FD562DCcF235E5D43A02ce9B1",
+  "PSAIL": "0x1448e99448D980A2bb126F74F95A66165f777777"
+ },
+ "contracts": [
+  {
+   "name": "StratumVault",
+   "address": "0x74e4Eeb7942318e678de726085fa85821A8D8c9b",
+   "codeSha256": "991c4639428b251f8c5c9461c8963e3e0af4b7f45e4f55276c9316999c67a73a"
+  },
+  {
+   "name": "VaultHonkVerifierOpt",
+   "address": "0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5",
+   "codeSha256": "0d83dfce600608ffb22ea1da501679e9629f378a507cbc4f418b34a174b16a7f"
+  },
+  {
+   "name": "VaultSwapAdapter",
+   "address": "0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a",
+   "codeSha256": "a41b008e95c6e9bef829f26ce8a36a5772138c51cb21fc954ac1d02556c998af"
+  },
+  {
+   "name": "FlapRouter",
+   "address": "0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0",
+   "codeSha256": "bdd205e37a6df4b9fef1a6d4a54ffae0d4d59f18d26a0c2ba5b341409c098244"
+  }
+ ],
+ "actions": [
+  {
+   "id": "P1",
+   "kind": "make private",
+   "title": "Make 2.5 USDT private",
+   "hash": "0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be",
+   "timeUTC": "2026-12-29 23:32:14",
+   "block": 142264311,
+   "gasUsed": 1233966,
+   "seconds": 1.1,
+   "token": "USDT",
+   "amount": "2.5"
+  },
+  {
+   "id": "P2",
+   "kind": "make private",
+   "title": "Make 1 USDT private",
+   "hash": "0x304eaaf67158ba863fdb0e5d56bfb67c0178ac89f4530a9e68f6ad184d56d1ee",
+   "timeUTC": "2026-12-30 10:47:36",
+   "block": 142354325,
+   "gasUsed": 1243198,
+   "seconds": 1.2,
+   "token": "USDT",
+   "amount": "1"
+  },
+  {
+   "id": "T1",
+   "kind": "private transfer",
+   "title": "Private transfer of 1 USDT",
+   "hash": "0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374",
+   "timeUTC": "2026-12-30 00:36:58",
+   "block": 142272938,
+   "gasUsed": 3266515,
+   "seconds": 0.8,
+   "token": "USDT",
+   "amount": "1",
+   "amountUnits": "1000000000000000000",
+   "networkFeeBNB": "0.0002"
+  },
+  {
+   "id": "T2",
+   "kind": "private transfer",
+   "title": "Private transfer of 0.5 USDT",
+   "hash": "0xe9187c758712e18e9139c6f8819d73d974745e496b53a65207c88c09e53dd600",
+   "timeUTC": "2026-12-30 10:52:31",
+   "block": 142354980,
+   "gasUsed": 3248336,
+   "seconds": 1.1,
+   "token": "USDT",
+   "amount": "0.5",
+   "amountUnits": "500000000000000000",
+   "networkFeeBNB": "0.0002"
+  },
+  {
+   "id": "S1",
+   "kind": "private swap",
+   "title": "Private swap of 1 USDT to BNB",
+   "hash": "0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc",
+   "timeUTC": "2026-12-30 00:37:02",
+   "block": 142272948,
+   "gasUsed": 4501065,
+   "seconds": 0.7,
+   "sell": "USDT",
+   "sellAmount": "1",
+   "buy": "WBNB",
+   "buyAmount": "0.002180501817516653",
+   "networkFeeBNB": "0.0003"
+  },
+  {
+   "id": "S2",
+   "kind": "private swap",
+   "title": "Private swap of 0.3 UNI to USDT",
+   "hash": "0x4dd2ab90697c6c2c0c05aa61e66e3fd6e6ded4fe19b8256b17ece960b053eecd",
+   "timeUTC": "2026-12-30 10:52:14",
+   "block": 142354943,
+   "gasUsed": 4605870,
+   "seconds": 1.1,
+   "sell": "UNI",
+   "sellAmount": "0.3",
+   "buy": "USDT",
+   "buyAmount": "1.387770346675543007",
+   "networkFeeBNB": "0.0003"
+  },
+  {
+   "id": "M1",
+   "kind": "private meme buy",
+   "title": "Private buy of a meme token on the Flap curve for 0.001 BNB",
+   "hash": "0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40",
+   "timeUTC": "2026-12-29 23:32:26",
+   "block": 142264337,
+   "gasUsed": 4782844,
+   "seconds": 1.3,
+   "sell": "WBNB",
+   "sellAmount": "0.001",
+   "buy": "PSAIL",
+   "buyAmount": "171922.012643369205141624",
+   "networkFeeBNB": "0.0003",
+   "through": {
+    "name": "the Flap curve",
+    "address": "0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0"
+   }
+  }
+ ],
+ "notes": 20,
+ "noteLayout": [
+  {
+   "name": "version",
+   "bytes": 1,
+   "sha256": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986"
+  },
+  {
+   "name": "X25519 public key",
+   "bytes": 32,
+   "sha256": "85824166a8a64c2a60720e2a1097c9d461925faaf5a6d115cb7fe10413c56803"
+  },
+  {
+   "name": "ML-KEM-768 ciphertext",
+   "bytes": 1088,
+   "sha256": "0acc80012ad3fffab432c84700769f22150e55ef5543a0431d74ef00233a1ff9"
+  },
+  {
+   "name": "encrypted note",
+   "bytes": 87,
+   "sha256": "6fa3924c6a81da7c2f7099564874a60d1dabf105ad81d22eb624bed77b6ffcc2"
+  },
+  {
+   "name": "authentication tag",
+   "bytes": 16,
+   "sha256": "6da3596bd2c1290bfa2ebc035a832ede04616d2a42b9e4f9131468422248b6f3"
+  }
+ ],
+ "showcase": {
+  "action": "T1",
+  "calldataBytes": 12644,
+  "notesAt": [
+   8804,
+   10084,
+   11364
+  ],
+  "note": 0
+ }
+}

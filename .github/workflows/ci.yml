@@ -1,4 +1,4 @@
-name: check the run, test
+name: check the runs, test
 
 on:
   push:
@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check the mainnet run against the chain
+        run: node mainnet/verify-mainnet.mjs
       - name: Check the testnet run against the chain
         run: node testnet/verify-testnet.mjs
       - name: Note encryption and NIST vectors
