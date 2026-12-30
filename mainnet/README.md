@@ -3,49 +3,55 @@
 Stratum is a private layer for BNB Chain. A user makes tokens private by moving them into a shared vault, then sends and
 swaps them inside it with zero-knowledge proofs.
 
-We tested four actions on **BNB Chain mainnet (chain id 56)** with small real amounts on 29 and 30 December 2026. Take a
-look: every transaction is on chain, and one command checks all of them. The team made these transactions to test the
-product. They are not user activity.
+We tested four actions on **BNB Chain mainnet (chain id 56)** with small real amounts from 25 to 30 December 2026: **190
+transactions, 56 tokens**. Take a look: every transaction is on chain, and one command checks all of them. The team made
+these transactions to test the product. They are not user activity.
 
-| What we tested | Transactions | Result |
-|---|---|---|
-| Make private | [P1, P2](#transactions) | 1.1 and 1.2 seconds |
-| Private transfer | [T1, T2](#transactions) | 0.8 and 1.1 seconds; sender, recipient, token and amount are not in the transaction |
-| Private swap | [S1, S2](#transactions) | 0.7 and 1.1 seconds; the trade is public, the trader is not in it |
-| Private meme buy | [M1](#transactions) | 1.3 seconds, on the Flap curve |
-| Quantum-resistant notes, X25519 with ML-KEM-768 | [all 20 notes](#quantum-resistant-notes) | every note has the hybrid form |
+| What we tested | Transactions | Median time | Result |
+|---|---|---|---|
+| Make private | [33](TRANSACTIONS.md#make-private) | 2.1 s | BNB, USDT, DOGE, UNI and a tokenized stock moved into the vault |
+| Private transfer | [26](TRANSACTIONS.md#private-transfer) | 0.9 s | sender, recipient, token and amount are not in the transaction |
+| Private swap | [107](TRANSACTIONS.md#private-swap) | 0.9 s | 36 tokens, 7 of them tokenized stocks and funds; the trade is public, the trader is not in it |
+| Private meme buy | [24](TRANSACTIONS.md#private-meme-buy) | 1.2 s | 19 memes, on the Flap and OpenFour curves and in pools |
+| Quantum-resistant notes, X25519 with ML-KEM-768 | [all 637 notes](#quantum-resistant-notes) | | every note has the hybrid form |
 
-Check it yourself, without keys or packages: `node verify-mainnet.mjs`.
+Check it yourself, without keys or packages: `node verify-mainnet.mjs`. It takes about ten seconds.
 
 ## Transactions
 
-"Seconds" is the time from the click in the wallet until the wallet saw the result, on one desktop PC. It is our own
-measurement. Everything else in the table is read from the chain.
+| | 25 Dec | 26 Dec | 27 Dec | 28 Dec | 29 Dec | 30 Dec | All |
+|---|---|---|---|---|---|---|---|
+| Make private | 2 | 2 | 1 | 22 | 5 | 1 | 33 |
+| Private transfer | 1 | | | 18 | 3 | 4 | 26 |
+| Private swap | 1 | 10 | 18 | 62 | 12 | 4 | 107 |
+| Private meme buy | | | 4 | 16 | 3 | 1 | 24 |
+
+[**All 190 with links**](TRANSACTIONS.md). Four of them to start with:
 
 | | Action | Transaction | Time (UTC) | Gas | Seconds |
 |---|---|---|---|---|---|
-| P1 | Make 2.5 USDT private | [`0x7ebee896…ab43be`](https://bscscan.com/tx/0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be) | 29 Dec, 23:32:14 | 1,233,966 | 1.1 |
-| P2 | Make 1 USDT private | [`0x304eaaf6…56d1ee`](https://bscscan.com/tx/0x304eaaf67158ba863fdb0e5d56bfb67c0178ac89f4530a9e68f6ad184d56d1ee) | 30 Dec, 10:47:36 | 1,243,198 | 1.2 |
-| T1 | Private transfer of 1 USDT | [`0x25474508…7cd374`](https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374) | 30 Dec, 00:36:58 | 3,266,515 | 0.8 |
-| T2 | Private transfer of 0.5 USDT | [`0xe9187c75…3dd600`](https://bscscan.com/tx/0xe9187c758712e18e9139c6f8819d73d974745e496b53a65207c88c09e53dd600) | 30 Dec, 10:52:31 | 3,248,336 | 1.1 |
-| S1 | Private swap of 1 USDT to 0.0021805 BNB | [`0x85924c1e…ed27fc`](https://bscscan.com/tx/0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc) | 30 Dec, 00:37:02 | 4,501,065 | 0.7 |
-| S2 | Private swap of 0.3 UNI to 1.38777 USDT | [`0x4dd2ab90…53eecd`](https://bscscan.com/tx/0x4dd2ab90697c6c2c0c05aa61e66e3fd6e6ded4fe19b8256b17ece960b053eecd) | 30 Dec, 10:52:14 | 4,605,870 | 1.1 |
-| M1 | Private buy of 171,922 PSAIL for 0.001 BNB on the Flap curve | [`0xd44f42e7…2ecf40`](https://bscscan.com/tx/0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40) | 29 Dec, 23:32:26 | 4,782,844 | 1.3 |
+| P32 | Make 2.5 USDT private | [`0x7ebee896…ab43be`](https://bscscan.com/tx/0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be) | 29 Dec, 23:32:14 | 1,233,966 | 1.1 |
+| T23 | Private transfer of 1 USDT | [`0x25474508…7cd374`](https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374) | 30 Dec, 00:36:58 | 3,266,515 | 0.8 |
+| S104 | Private swap of 1 USDT to 0.0021805 BNB | [`0x85924c1e…ed27fc`](https://bscscan.com/tx/0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc) | 30 Dec, 00:37:02 | 4,501,065 | 0.7 |
+| M23 | Private buy of 171,922 PSAIL for 0.001 BNB on the Flap curve | [`0xd44f42e7…2ecf40`](https://bscscan.com/tx/0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40) | 29 Dec, 23:32:26 | 4,782,844 | 1.0 |
 
-The gas price was 0.05 gwei. PSAIL is our own test token. All fields are in [`results.json`](results.json).
+"Seconds" is the time from the click until the wallet saw the result, on one desktop PC. We timed 137 of the 190
+transactions; 111 of them took less than 2 seconds. For "Make private" the time includes the token approval where one was
+needed. It is our own measurement. Everything else is read from the chain. PSAIL is our own test token. All fields are in
+[`results.json`](results.json).
 
 ## What a transaction shows and what it does not
 
 | | Public | Not in the transaction |
 |---|---|---|
-| Make private (P1, P2) | sender, token, amount | the private address that owns the note, and which later transaction spends it |
-| Private transfer (T1, T2) | the relayer that sent it, the network fee of 0.0002 BNB, three spend marks, three encrypted notes of equal size | sender, recipient, token, amount |
-| Private swap (S1, S2) | the relayer, the network fee, both tokens, both amounts, the pools | whose notes paid for it and who owns the result |
-| Private meme buy (M1) | the relayer, the network fee, the token, both amounts, the curve | who bought it |
+| Make private | sender, token, amount | the private address that owns the note, and which later transaction spends it |
+| Private transfer | the relayer that sent it, the network fee, three spend marks, three encrypted notes of equal size | sender, recipient, token, amount |
+| Private swap | the relayer, the network fee, both tokens, both amounts, the pools | whose notes paid for it and who owns the result |
+| Private meme buy | the relayer, the network fee, the token, both amounts, the curve or the pool | who bought it |
 
-We say that T1 moved 1 USDT and T2 moved 0.5 USDT because we made them. The chain does not say it: the checker searches
-both transactions and their events for the token, the amount and the public address of the test wallet and finds none of
-them. The only token that moves in them is the network fee.
+We say that T23 moved 1 USDT because we made it. The chain does not say it: the checker searches each of the 26 private
+transfers and its events for the token, the amount and the public addresses of the test wallets and finds none of them.
+The only token that moves in them is BNB, for the network fee.
 
 A swap needs a public pool, so the trade itself is public. The result goes back into the vault as a new private note. The
 buyer that the pool or the curve sees is a Stratum contract, the same for everybody.
@@ -61,11 +67,11 @@ together:
 
 The key that opens the note is made from both, so reading it takes breaking both.
 
-**One note, byte by byte.** This is the first of the three ciphertexts of T1. To find it on BscScan, open
-[T1](https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374), take the input data and
+**One note, byte by byte.** This is the first of the three ciphertexts of T23. To find it on BscScan, open
+[T23](https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374), take the input data and
 count 8,804 bytes from its start.
 
-| Bytes | Size | What it is | In T1 |
+| Bytes | Size | What it is | In T23 |
 |---|---|---|---|
 | 0 | 1 | version of the format | `02` |
 | 1 to 32 | 32 | X25519 public key, new for every note | `d540f9c7…ba8006` |
@@ -78,11 +84,11 @@ The other two start at bytes 10,084 and 11,364 and have the same form. 1,088 byt
 ciphertext in FIPS 203. The code that writes these bytes is in
 [`note-encryption/src/encryption.ts`](../note-encryption/src/encryption.ts).
 
-**Anybody can check this on the chain, without a key.** The checker takes all 20 notes of the seven transactions:
+**Anybody can check this on the chain, without a key.** The checker takes all 637 notes of the 190 transactions:
 
-- the 32-byte part is a point of Curve25519 in all 20. Half of all random numbers are not;
-- ML-KEM-768 rounds its numbers in a way that makes 257 of 1,024 values more frequent than the rest. The 1,088-byte parts
-  of the 20 notes show this pattern: they fit it about 10^55 times better than random bytes.
+- the 32-byte part is a point of Curve25519 in all 637. Half of all random numbers are not;
+- ML-KEM-768 rounds its numbers in a way that makes 257 of 1,024 values more frequent than the rest. In random bytes these
+  values make up 25.1% of the numbers, in an ML-KEM-768 ciphertext 30.9%. In our notes it is **30.9% of 489,216 numbers**.
 
 The wallet encrypts its own notes, such as change, with a 256-bit symmetric key that only the wallet has. They get the same
 form and the same size, so a payment cannot be told from change.
@@ -105,9 +111,11 @@ and the ECDSA signatures of BNB Chain accounts use today's cryptography and are 
 | VaultHonkVerifierOpt | Proof verifier | [`0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5`](https://bscscan.com/address/0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5) |
 | VaultSwapAdapter | Private swaps | [`0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a`](https://bscscan.com/address/0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a) |
 | FlapRouter | Trades on the Flap curve | [`0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0`](https://bscscan.com/address/0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0) |
+| OpenFourRouter | Trades on the OpenFour curve | [`0xC43C2300eBE283d4580fAF8FeC56DDCBd73c2A40`](https://bscscan.com/address/0xC43C2300eBE283d4580fAF8FeC56DDCBd73c2A40) |
 
 The source of the first three is in [stratum-contracts](https://github.com/StratumBNB/stratum-contracts). Accounts: test
-wallet [`0x3440eF6BFD4B546C2d14B246f6D4a103EdA8b93F`](https://bscscan.com/address/0x3440eF6BFD4B546C2d14B246f6D4a103EdA8b93F),
+wallets [`0x3440eF6BFD4B546C2d14B246f6D4a103EdA8b93F`](https://bscscan.com/address/0x3440eF6BFD4B546C2d14B246f6D4a103EdA8b93F)
+and [`0x0fE0C8Ee87DCD082FE2dc3433BF325d106C95403`](https://bscscan.com/address/0x0fE0C8Ee87DCD082FE2dc3433BF325d106C95403),
 relayer [`0x9DB0bD5FA1cc3A681CF967Db125eFC979a8779E2`](https://bscscan.com/address/0x9DB0bD5FA1cc3A681CF967Db125eFC979a8779E2).
 
 ## Limits of this run
@@ -116,7 +124,7 @@ relayer [`0x9DB0bD5FA1cc3A681CF967Db125eFC979a8779E2`](https://bscscan.com/addre
 - How well a user is hidden also depends on how many people use the vault.
 - We ran the relayer. A relayer sees the network address of whoever sends it a transaction and can refuse to send it. It
   cannot change the recipient, the amount or the fee.
-- The seconds are from single runs on one PC, not a benchmark.
+- The seconds are from our own runs on one PC over six days, while we were still working on the speed. They are not a benchmark.
 
 ## Reproduce
 
@@ -126,7 +134,8 @@ Node 20 or newer; no keys, no packages, read-only:
 node verify-mainnet.mjs
 ```
 
-It reads public nodes of BNB Chain and checks the code of the contracts, each receipt, the public fields, the token
-movements, the spend marks, what is absent, and the parts of the notes. It also asks the deployed verifier about the proofs
-of T1 to M1, unchanged and with one digit changed. It should end with `68 checks passed, 0 failed`; the output of our
-own check is in [`check-output.txt`](check-output.txt). `--rpc <url>` takes another node; it must keep old transactions.
+It reads public nodes of BNB Chain and checks the code of the contracts and, for each transaction, the receipt, the public
+fields, the token movements, the spend marks, what is absent, and the parts of the notes. It also asks the deployed verifier
+about all 157 proofs, unchanged and with one digit changed. It should end with `1,932 checks passed, 0 failed`; the output
+of our own check is in [`check-output.txt`](check-output.txt). `--rpc <url>` takes another node; it must keep old
+transactions.

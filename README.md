@@ -10,14 +10,16 @@
 
 **Stratum is a private layer for BNB Chain with quantum-resistant notes.** We tested it on BNB Chain mainnet and testnet. Take a look: the transactions are on chain, and one command checks each run.
 
-## Mainnet, 29 and 30 December 2026
+## Mainnet, 25 to 30 December 2026
 
-| What we tested | Transactions | Seconds from the click | What the chain shows |
+**190 transactions, 56 tokens, 637 encrypted notes.**
+
+| What we tested | Transactions | Median time | What the chain shows |
 |---|---|---|---|
-| Make private | [2.5 USDT](https://bscscan.com/tx/0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be), [1 USDT](https://bscscan.com/tx/0x304eaaf67158ba863fdb0e5d56bfb67c0178ac89f4530a9e68f6ad184d56d1ee) | 1.1, 1.2 | sender, token, amount |
-| Private transfer | [1 USDT](https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374), [0.5 USDT](https://bscscan.com/tx/0xe9187c758712e18e9139c6f8819d73d974745e496b53a65207c88c09e53dd600) | 0.8, 1.1 | only the relayer and its fee; no sender, recipient, token or amount |
-| Private swap | [USDT to BNB](https://bscscan.com/tx/0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc), [UNI to USDT](https://bscscan.com/tx/0x4dd2ab90697c6c2c0c05aa61e66e3fd6e6ded4fe19b8256b17ece960b053eecd) | 0.7, 1.1 | the trade, not the trader |
-| Private meme buy | [on the Flap curve](https://bscscan.com/tx/0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40) | 1.3 | the trade, not the buyer |
+| Make private | [33](mainnet/TRANSACTIONS.md#make-private) | 2.1 s | sender, token, amount |
+| Private transfer | [26](mainnet/TRANSACTIONS.md#private-transfer) | 0.9 s | only the relayer and its fee; no sender, recipient, token or amount |
+| Private swap | [107](mainnet/TRANSACTIONS.md#private-swap) | 0.9 s | the trade, not the trader |
+| Private meme buy | [24](mainnet/TRANSACTIONS.md#private-meme-buy) | 1.2 s | the buy, not the buyer |
 
 [The mainnet report](mainnet/README.md) · check it: `node mainnet/verify-mainnet.mjs`
 
@@ -53,7 +55,7 @@ node mainnet/verify-mainnet.mjs
 node testnet/verify-testnet.mjs
 ```
 
-The mainnet check reads each receipt, says what is public in it, searches it for what should not be there, asks the deployed verifier about each proof and takes the notes apart. It ends with `68 checks passed, 0 failed`.
+The mainnet check reads each receipt, says what is public in it, searches it for what should not be there, asks the deployed verifier about each proof and takes the notes apart. It ends with `1,932 checks passed, 0 failed`.
 
 The testnet check covers the contracts' code, every receipt of the run, the public fields and the payouts, and asks the vault again about each protection rule. It ends with `61 checks passed, 0 failed, 4 notes`. The notes are the four rules tested with `eth_call`, which leaves no transaction.
 

@@ -1,91 +1,216 @@
-BNB Chain mainnet. All transactions were made by the Stratum team to test the product.
+BNB Chain mainnet, 190 transactions. All of them were made by the Stratum team to test the product.
 
 Chain and contracts
 ok     chain id is 56
-ok     0x74e4Eeb7942318e678de726085fa85821A8D8c9b StratumVault: 23992 bytes of code, as recorded
-ok     0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5 VaultHonkVerifierOpt: 21167 bytes of code, as recorded
-ok     0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a VaultSwapAdapter: 8194 bytes of code, as recorded
-ok     0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0 FlapRouter: 3398 bytes of code, as recorded
+ok     0x74e4Eeb7942318e678de726085fa85821A8D8c9b StratumVault: 23,992 bytes of code, as recorded
+ok     0x3EF328e5DaFDa6e5bE41571EfcE618D2B7374Dc5 VaultHonkVerifierOpt: 21,167 bytes of code, as recorded
+ok     0xDcCC0e4f555D93780CD492E3E676dcD6F2e8647a VaultSwapAdapter: 8,194 bytes of code, as recorded
+ok     0x110dd4E9CA1C83FFFE2ec419E65ebaBB151304F0 FlapRouter: 3,398 bytes of code, as recorded
+ok     0xC43C2300eBE283d4580fAF8FeC56DDCBd73c2A40 OpenFourRouter: 3,679 bytes of code, as recorded
 
-P1  Make 2.5 USDT private
-       https://bscscan.com/tx/0x7ebee8963673f75be030a3fedc6f923ff3a7d875a873a7ad485478ad0eab43be
-ok     in block 142264311, 2026-12-29 23:32:14 UTC, gas 1233966, sent to the vault
-ok     public: the sender 0x3440ef6bfd4b546c2d14b246f6d4a103eda8b93f, the token USDT, the amount 2.5
-ok     the new private note is one ciphertext of 1,224 bytes
+Make private: 33 transactions, median 2.1 s in the 20 that we timed
+       public: the wallet, the token and the amount. The new note is a ciphertext
+ok     P1   0xa357871c...446d92  12-25 22:56   3.2 s  0.01 WBNB
+ok     P2   0x3a041fbb...202537  12-25 22:56   2.3 s  8 USDT
+ok     P3   0xfc967d50...853fbe  12-26 03:30          0.045 WBNB
+ok     P4   0xce9dd7f9...970d22  12-26 03:35          0.04 WBNB
+ok     P5   0x48533714...e24e2e  12-27 02:25          0.052 WBNB
+ok     P6   0xe9987e8a...2981fa  12-28 03:30   2.4 s  5 DOGE
+ok     P7   0x3bff1205...61ffa5  12-28 03:31   3.4 s  0.002 WBNB
+ok     P8   0xc4a32824...1ad7df  12-28 03:32   2.4 s  1 DOGE
+ok     P9   0xcadccee3...35513b  12-28 03:32   3.9 s  0.001 WBNB
+ok     P10  0x0f0294d1...e755c9  12-28 03:43   3.4 s  0.005 WBNB
+ok     P11  0xec4a5e17...552754  12-28 03:43   2.4 s  0.5 DOGE
+ok     P12  0xec2360c7...d6bd54  12-28 03:43   3.4 s  0.004 WBNB
+ok     P13  0x59d050a1...e5b631  12-28 03:43   2.9 s  0.2 UNI
+ok     P14  0x84090b1f...110829  12-28 03:44   1.9 s  0.4 DOGE
+ok     P15  0x5c5e816a...73ba11  12-28 03:44   1.9 s  0.003 WBNB
+ok     P16  0x34de4c9e...ef7c5b  12-28 03:44   1.9 s  0.1 UNI
+ok     P17  0xf5895deb...8746d2  12-28 03:46   1.9 s  0.003 WBNB
+ok     P18  0xcc108d44...809f21  12-28 03:46   1.4 s  10 USDT
+ok     P19  0xedee2dab...11fc84  12-28 04:55          0.0008 WBNB
+ok     P20  0xf7bc8925...e4808b  12-28 04:57          0.0005 WBNB
+ok     P21  0xb2102dbf...5dd0ed  12-28 04:57          0.15 USDT
+ok     P22  0xbf4cb006...7dac3c  12-28 05:39   1.3 s  4.1651 USDT
+ok     P23  0xf835d7d1...923dea  12-28 10:33   1.4 s  0.0006 WBNB
+ok     P24  0x5a4245de...4dad5e  12-28 12:56          0.02 WBNB
+ok     P25  0xbf7b86a1...15550d  12-28 13:56          11.8 USDT
+ok     P26  0xd9ec31bc...546b27  12-28 13:56          0.03 WBNB
+ok     P27  0x028f4f93...428caf  12-28 14:17          0.004549 TSLAon
+ok     P28  0x749f5628...21b6d6  12-29 08:57   1.1 s  0.002 WBNB
+ok     P29  0x956ea2a7...9eb3df  12-29 16:58          0.005766 WBNB
+ok     P30  0x0a20d3e7...ee0162  12-29 17:06          0.005048 WBNB
+ok     P31  0xd10b2a37...2f1f7e  12-29 22:43          0.004373 WBNB
+ok     P32  0x7ebee896...ab43be  12-29 23:32   1.1 s  2.5 USDT
+ok     P33  0x304eaaf6...56d1ee  12-30 10:47   1.2 s  1 USDT
 
-P2  Make 1 USDT private
-       https://bscscan.com/tx/0x304eaaf67158ba863fdb0e5d56bfb67c0178ac89f4530a9e68f6ad184d56d1ee
-ok     in block 142354325, 2026-12-30 10:47:36 UTC, gas 1243198, sent to the vault
-ok     public: the sender 0x3440ef6bfd4b546c2d14b246f6d4a103eda8b93f, the token USDT, the amount 1
-ok     the new private note is one ciphertext of 1,224 bytes
+Private transfer: 26 transactions, median 0.9 s in the 26 that we timed
+       public: the relayer and its fee. Not there: sender, recipient, token, amount
+ok     T1   0x6e9e4cc4...f3525c  12-25 22:56   2.7 s  2 USDT (we say so, the chain does not)
+ok     T2   0x5045b918...8465b2  12-28 03:30   0.5 s  5 DOGE (we say so, the chain does not)
+ok     T3   0x607fa798...63b634  12-28 03:30   1.2 s  4 DOGE (we say so, the chain does not)
+ok     T4   0x07be891a...5863e1  12-28 03:43   1.2 s  0.001 LINK (we say so, the chain does not)
+ok     T5   0x5a0c2dc1...83c8ac  12-28 04:18   1.4 s  0.3 XVS (we say so, the chain does not)
+ok     T6   0xd97e5564...6153b9  12-28 04:18   0.4 s  2 TRX (we say so, the chain does not)
+ok     T7   0xce6c5231...4f817e  12-28 04:54   0.5 s  0.004 BCH (we say so, the chain does not)
+ok     T8   0x6da412b8...17a5b2  12-28 04:54   1.2 s  1 FIL (we say so, the chain does not)
+ok     T9   0x9b51da6a...97ba35  12-28 06:08   0.6 s  0.9 FIL (we say so, the chain does not)
+ok     T10  0xbef58745...15eebe  12-28 06:08   1.3 s  1.5 TRX (we say so, the chain does not)
+ok     T11  0x4dc6db02...b2de34  12-28 09:54   2.0 s  1 USDT (we say so, the chain does not)
+ok     T12  0x12c60552...4bef90  12-28 09:54   1.1 s  0.9 USDT (we say so, the chain does not)
+ok     T13  0x7d61a3e8...fc5efe  12-28 09:54   1.1 s  0.8 USDT (we say so, the chain does not)
+ok     T14  0x450cd654...526380  12-28 10:35   0.9 s  15 DOGE (we say so, the chain does not)
+ok     T15  0xe31086f7...417c5b  12-28 10:35   0.7 s  16 DOGE (we say so, the chain does not)
+ok     T16  0x67aa367e...6fb769  12-28 10:35   0.7 s  17 DOGE (we say so, the chain does not)
+ok     T17  0xcf665c90...703cc4  12-28 14:17   0.5 s  0.7 USDT (we say so, the chain does not)
+ok     T18  0x81f19045...b3c7bd  12-28 14:25   0.5 s  0.3 USDT (we say so, the chain does not)
+ok     T19  0x99eb9c39...7e6647  12-28 20:48   0.7 s  0.5 USDT (we say so, the chain does not)
+ok     T20  0xad7ba04d...32ece2  12-29 08:57   1.0 s  0.001 WBNB (we say so, the chain does not)
+ok     T21  0x12b40f0d...379a6d  12-29 09:36   0.9 s  1 USDT (we say so, the chain does not)
+ok     T22  0x2761c4f5...c4f560  12-29 23:32   0.7 s  1 USDT (we say so, the chain does not)
+ok     T23  0x2547450e...7cd374  12-30 00:36   0.8 s  1 USDT (we say so, the chain does not)
+ok     T24  0xe9187c75...3dd600  12-30 10:52   0.9 s  0.5 USDT (we say so, the chain does not)
+ok     T25  0x7dee7d07...6c0f5f  12-30 10:59   5.6 s  4 USDT (we say so, the chain does not)
+ok     T26  0x42f70880...f7d2e4  12-30 17:07   1.1 s  0.4 USDT (we say so, the chain does not)
 
-T1  Private transfer of 1 USDT
-       https://bscscan.com/tx/0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374
-ok     in block 142272938, 2026-12-30 00:36:58 UTC, gas 3266515, sent to the vault
-ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
-ok     public: the network fee, 0.0002 BNB, paid by the vault from a private note
-ok     the fields for recipient, token and amount are empty
-ok     no token moved except the network fee
-ok     not in the transaction or its events: the token (USDT) and the amount (1)
-ok     not in the transaction or its events: the test wallet's public address
-ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
-ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
-ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+Private swap: 107 transactions, median 0.9 s in the 77 that we timed
+       public: the trade. Not there: whose trade it is
+ok     S1   0xc2b69043...b76492  12-25 22:56   1.1 s  3 USDT > 0.006395 WBNB
+ok     S2   0x5d21674e...1ae219  12-26 03:30          0.005 WBNB > 2.3121 USDT
+ok     S3   0x97b54534...84441f  12-26 03:30          0.02 WBNB > 6.1576 Cake
+ok     S4   0x1ec41ff0...9bcd6b  12-26 03:30          6.13 Cake > 0.01977 WBNB
+ok     S5   0x4f3e1c1d...9a38d7  12-26 03:35          0.02 WBNB > 6.1542 Cake
+ok     S6   0xc945c87d...bc13f5  12-26 03:35          6.1 Cake > 0.01968 WBNB
+ok     S7   0xcf51cf07...5d2b32  12-26 04:29          0.004 WBNB > 1.8330 USDT
+ok     S8   0x462f0c6f...6bb7b2  12-26 04:36          0.004 WBNB > 1.8359 USDT
+ok     S9   0x08ff29d6...77fe7d  12-26 09:36          1.94 USDT > 0.004163 WBNB
+ok     S10  0x05ca0395...c19763  12-26 09:46          0.003 WBNB > 1.3871 USDT
+ok     S11  0xa348412c...46fe80  12-26 09:54          2.5 USDT > 0.005373 WBNB
+ok     S12  0xdf94eb36...9db97d  12-27 02:25          0.024 WBNB > 11.1432 USDT
+ok     S13  0x346f6ee4...9b5f88  12-27 03:18          0.003 WBNB > 5630430.4389 Cheems
+ok     S14  0x9ba26340...1cef5c  12-27 03:18          5630000 Cheems > 0.002966 WBNB
+ok     S15  0x429127af...447f14  12-27 10:55          2 USDT > 0.01403 NVDAon
+ok     S16  0x5d882c97...9e0410  12-27 10:56          2 USDT > 0.001125 wBETH
+ok     S17  0xd36b4324...869c73  12-27 10:56          2 USDT > 0.001251 ETH
+ok     S18  0x1f2c0a21...c4e93b  12-27 10:58          2 USDT > 0.01402 NVDAon
+ok     S19  0x0af97fb3...310a2a  12-27 10:58          2 USDT > 0.001124 wBETH
+ok     S20  0x04fc7826...6f9e0a  12-27 10:59          2 USDT > 0.001251 ETH
+ok     S21  0xf33047ed...fb320f  12-27 11:00          0.028 NVDAon > 3.8882 USDT
+ok     S22  0x1c4c9d6a...be2d2b  12-27 11:00          0.00222 wBETH > 3.9175 USDT
+ok     S23  0x75e1986c...7308e6  12-27 11:00          0.0025 ETH > 3.9693 USDT
+ok     S24  0x260fff32...617f5b  12-27 11:01          2 USDT > 0.00004003 BTCB
+ok     S25  0x636fd836...9eb4bb  12-27 11:01          0.0000398 BTCB > 1.9758 USDT
+ok     S26  0xd5ab678e...2981b9  12-27 11:01          2 USDT > 0.03302 SOL
+ok     S27  0xeee18d5b...849b88  12-27 11:01          0.0329 SOL > 1.9780 USDT
+ok     S28  0x2c2b8f83...030550  12-27 11:01          2 USDT > 5.01483 ASTER
+ok     S29  0x1f7f0f48...2101ca  12-27 11:01          5.01 ASTER > 1.9858 USDT
+ok     S30  0x5332b3c0...31e3f4  12-28 02:19          0.004 WBNB > 1.8393 USDT
+ok     S31  0x576da215...f96ffb  12-28 03:21   0.7 s  1.5 USDT > 1.9118 XRP
+ok     S32  0xfe0d8e81...9fbb0c  12-28 03:21   2.7 s  1.6 USDT > 33.4329 DOGE
+ok     S33  0x47f17e1f...75b8e8  12-28 03:30   0.8 s  1.89 XRP > 1.4687 USDT
+ok     S34  0x399fd600...2134a0  12-28 03:30   0.9 s  1.5 USDT > 0.1954 LINK
+ok     S35  0xa270b358...785703  12-28 03:31   0.6 s  2 USDT > 0.006764 GOOGLon
+ok     S36  0x00a4290f...02c748  12-28 03:31   1.7 s  1.5 USDT > 0.2643 AVAX
+ok     S37  0x68da99e7...793cdf  12-28 03:43   1.2 s  1 USDT > 8.08185 ADA
+ok     S38  0x35e9989c...6f7fd1  12-28 03:43   0.9 s  0.194 LINK > 1.4734 USDT
+ok     S39  0x002e5a5b...1dc5d3  12-28 04:09   0.9 s  2 USDT > 0.04794 LTC
+ok     S40  0x7b48ca9d...37be81  12-28 04:09   0.8 s  2 USDT > 533907.8678 PEPE
+ok     S41  0x939c7537...3486f3  12-28 04:11   0.8 s  0.0479 LTC > 530910.7535 PEPE
+ok     S42  0xe8987114...d7288b  12-28 04:11   1.1 s  0.262 AVAX > 0.6559 XVS
+ok     S43  0xa51ac2d9...ef87ba  12-28 04:18   0.5 s  400000 PEPE > 0.002166 QQQon
+ok     S44  0x75343b84...99b0ab  12-28 04:18   0.8 s  0.004 WBNB > 6.3967 TRX
+ok     S45  0xa62c8ef1...dbf9cb  12-28 04:18   0.6 s  300000 PEPE > 2.4417 FIL
+ok     S46  0xf3bcda27...2014d0  12-28 04:18   0.6 s  0.00676 GOOGLon > 1.9472 USDT
+ok     S47  0x2a82e6be...d93584  12-28 04:41   2.1 s  2 USDT > 0.01089 BCH
+ok     S48  0xca43f17c...2010ad  12-28 04:42   0.6 s  8.06 ADA > 0.9874 USDT
+ok     S49  0x831f52e3...f797a1  12-28 04:44   2.0 s  2 USDT > 644062.2362 SHIB
+ok     S50  0xb04ce848...839b63  12-28 04:45   0.7 s  2 USDT > 8.3407 TWT
+ok     S51  0x30223fb0...0f1e9c  12-28 04:45          8.33 TWT > 1.9768 USDT
+ok     S52  0x62280ebf...de14bd  12-28 04:46   1.7 s  2 USDT > 2.1811 ATOM
+ok     S53  0xdcfac2ec...669fa5  12-28 04:47   1.5 s  2.17 ATOM > 1.9676 USDT
+ok     S54  0xeafc807b...1fc1d6  12-28 04:47   1.2 s  2 USDT > 4.4241 FIL
+ok     S55  0x1d0e72b1...541c03  12-28 04:47   1.1 s  2 USDT > 0.00004131 SolvBTC
+ok     S56  0x24f4ef6b...479c97  12-28 04:56   1.0 s  2 USDT > 2.5527 XRP
+ok     S57  0xad187f0d...32a27d  12-28 04:56   0.7 s  2.5 XRP > 1.9379 USDT
+ok     S58  0xd45093cb...3fd1d7  12-28 05:31   0.9 s  642000 SHIB > 3.7441 DOT
+ok     S59  0x0025cd6f...d3add0  12-28 05:31   0.6 s  0.0000411 SolvBTC > 1.9780 USD1
+ok     S60  0x6c200dba...b65d8f  12-28 05:36   1.3 s  1.95 USD1 > 1.9417 USDC
+ok     S61  0x53b5f822...c6f753  12-28 05:36   1.3 s  3.72 DOT > 0.05066 SLVon
+ok     S62  0x957565c3...40c520  12-28 05:36   6.2 s  24 DOGE > 0.04977 GMEon
+ok     S63  0xe9dd3317...201270  12-28 05:36   1.0 s  1.93 USDC > 1.9323 FDUSD
+ok     S64  0x3deb1d5e...1211b7  12-28 05:36   1.0 s  314000 PEPE > 0.01393 TLTon
+ok     S65  0x9459a316...8946cd  12-28 05:38   0.6 s  1.91 FDUSD > 0.05941 FXIon
+ok     S66  0xa081bee8...0f9829  12-28 05:38   1.5 s  0.0505 SLVon > 1.8934 USDT
+ok     S67  0x6cff748e...8910bb  12-28 05:38   1.1 s  0.0496 GMEon > 1.1184 USDT
+ok     S68  0x48d96b90...7b0c09  12-28 05:38   1.0 s  0.0138 TLTon > 1.1623 USDT
+ok     S69  0x15d6abb8...73e167  12-28 05:39   0.7 s  0.0592 FXIon > 1.8826 USDT
+ok     S70  0x9bacb23c...6ce126  12-28 06:08   0.5 s  9 DOGE > 0.4261 USDT
+ok     S71  0xdb61d132...818eef  12-28 09:52   1.5 s  1 USDT > 21.1618 DOGE
+ok     S72  0x9554ea19...0afaf6  12-28 09:52   1.0 s  0.9 USDT > 19.04189 DOGE
+ok     S73  0xfed73de8...0b3b22  12-28 09:52   1.1 s  0.8 USDT > 16.9256 DOGE
+ok     S74  0x4465814f...dc71b3  12-28 09:52   0.9 s  0.7 USDT > 14.8097 DOGE
+ok     S75  0x6f3ff709...11343c  12-28 09:52   5.9 s  72 DOGE > 3.3648 USDT
+ok     S76  0x224b73ef...a1370a  12-28 10:18  24.7 s  5.6 USDT > 118.3316 DOGE
+ok     S77  0x66b6182c...0f9903  12-28 10:34   1.3 s  59 DOGE > 0.006062 WBNB
+ok     S78  0xa476a9cb...f7f526  12-28 10:35   4.6 s  59.6 DOGE > 2.7865 USDT
+ok     S79  0xdb619094...261717  12-28 10:43   1.0 s  0.8 USDT > 16.9302 DOGE
+ok     S80  0x9c1b62b3...ff8961  12-28 10:43   4.1 s  2.19 USDT > 46.3487 DOGE
+ok     S81  0xf101ed4b...0aee87  12-28 14:14   0.6 s  1.5 USDT > 0.003261 WBNB
+ok     S82  0x3301c9cf...4c2c47  12-28 14:14   0.7 s  0.003 WBNB > 1.3712 USDT
+ok     S83  0xd0fc7455...639e36  12-28 14:15   2.0 s  20 DOGE > 0.9408 USDT
+ok     S84  0x4f36394a...15f7c7  12-28 14:17   1.0 s  0.6 USDT > 0.001305 WBNB
+ok     S85  0xf1b757c2...23d88a  12-28 14:25   0.5 s  0.0012 WBNB > 0.5471 USDT
+ok     S86  0x67bfe4c4...4a175a  12-28 14:25   1.5 s  0.002 WBNB > 3.2145 TRX
+ok     S87  0x5a2ae413...a4d78e  12-28 14:52   0.6 s  0.01 WBNB > 4.5616 USDT
+ok     S88  0xb0f0a277...58972c  12-28 15:15   1.0 s  3 USDT > 0.006522 WBNB
+ok     S89  0xd81a6ac0...9cd14b  12-28 15:19   0.5 s  3 USDT > 0.006529 WBNB
+ok     S90  0x88474582...e40f66  12-28 15:19   0.6 s  0.005 WBNB > 2.2834 USDT
+ok     S91  0x2b09ce36...b60c24  12-28 20:48   0.7 s  2 USDT > 0.004337 WBNB
+ok     S92  0xac1edc29...6af9bd  12-29 08:57   0.5 s  0.008 WBNB > 3.6869 USDT
+ok     S93  0x983d771b...47b314  12-29 08:58   1.6 s  0.007 WBNB > 3.2260 USDT
+ok     S94  0xa18f0c0b...9b5371  12-29 09:36   0.5 s  2 USDT > 0.004304 WBNB
+ok     S95  0x9d559311...735fdc  12-29 09:36   1.1 s  0.004 WBNB > 1.8469 USDT
+ok     S96  0xf69b759f...b446df  12-29 09:42   0.9 s  1 USDT > 0.002154 WBNB
+ok     S97  0x3c8c0a3d...019e9e  12-29 09:42   0.9 s  0.002 WBNB > 0.9224 USDT
+ok     S98  0x58620e5b...aab10a  12-29 21:29   0.6 s  0.0165 WBNB > 7.5309 USDT
+ok     S99  0x5fa61822...8a4d26  12-29 21:29   0.4 s  43 DOGE > 1.9736 USDT
+ok     S100 0x609d9f5a...0e5db5  12-29 23:32   0.8 s  2 USDT > 0.004360 WBNB
+ok     S101 0x4297d235...fb130f  12-29 23:34   0.4 s  9.09 TRX > 2.5848 USDT
+ok     S102 0x89a2a95c...a846d8  12-29 23:38   1.3 s  0.00687 BCH > 1.2257 USDT
+ok     S103 0xd9bab6f4...721228  12-29 23:38   0.8 s  0.0035 WBNB > 1.5949 USDT
+ok     S104 0x85924c1e...ed27fc  12-30 00:37   0.7 s  1 USDT > 0.002180 WBNB
+ok     S105 0x4dd2ab90...53eecd  12-30 10:52   0.9 s  0.3 UNI > 1.3877 USDT
+ok     S106 0xb632f34d...910433  12-30 10:59   1.3 s  7.04 TRX > 2.004817 USDT
+ok     S107 0xb92a082d...02fcf2  12-30 17:07   1.1 s  0.5 USDT > 0.001087 WBNB
 
-T2  Private transfer of 0.5 USDT
-       https://bscscan.com/tx/0xe9187c758712e18e9139c6f8819d73d974745e496b53a65207c88c09e53dd600
-ok     in block 142354980, 2026-12-30 10:52:31 UTC, gas 3248336, sent to the vault
-ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
-ok     public: the network fee, 0.0002 BNB, paid by the vault from a private note
-ok     the fields for recipient, token and amount are empty
-ok     no token moved except the network fee
-ok     not in the transaction or its events: the token (USDT) and the amount (0.5)
-ok     not in the transaction or its events: the test wallet's public address
-ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
-ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
-ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
+Private meme buy: 24 transactions, median 1.2 s in the 14 that we timed
+       public: the buy. Not there: who bought
+ok     M1   0x199d9c30...38bef1  12-27 03:10          0.003 WBNB > 5083497.9409 咯咯优学
+ok     M2   0x2a1ce2a9...3c10d2  12-27 03:10          0.003 WBNB > 2.5376 币安人生
+ok     M3   0x575f3df6...9de086  12-27 03:17          0.003 WBNB > 530084.4594 羊年大吉, on the OpenFour curve
+ok     M4   0xc6436f88...1eb90b  12-27 03:17          0.003 WBNB > 540365.4964 MEME, on the OpenFour curve
+ok     M5   0x7b744a28...25183b  12-28 03:37          0.002 WBNB > 19464.9206 QTSwap
+ok     M6   0xf92a43ed...d8bb0b  12-28 03:38          0.002 WBNB > 200961.1774 EndlessKnot
+ok     M7   0x9fbbc386...445212  12-28 04:22          0.003 WBNB > 39789.6574 蝴蝶托底
+ok     M8   0xb05a6814...f308fa  12-28 04:22          0.003 WBNB > 186296.04822 救命钱
+ok     M9   0x5440dc1a...59419b  12-28 04:22          0.003 WBNB > 113963.2458 羊羊暴富
+ok     M10  0xcbee2f1c...0443bf  12-28 05:57   0.8 s  1.5 USDT > 657202.06855 clark
+ok     M11  0x4840d488...6da6be  12-28 12:51   2.3 s  0.00356 WBNB > 233871.5016 同行者, on the Flap curve
+ok     M12  0x9e143623...8435df  12-28 13:57   1.8 s  0.003 WBNB > 30428.7994 Max
+ok     M13  0x1373c959...e4bb97  12-28 13:57   2.6 s  0.002 WBNB > 148312.5152 同行者, on the Flap curve
+ok     M14  0x25d3fb1a...823ea6  12-28 14:54   3.2 s  0.003 WBNB > 65560.4300 榜一, on the Flap curve
+ok     M15  0xda67a547...030d2b  12-28 14:54   3.2 s  0.003 WBNB > 12038.3032 NORA
+ok     M16  0x57881fd7...37c7ab  12-28 15:01   1.0 s  0.002 WBNB > 92715.9615 羊头, on the Flap curve
+ok     M17  0xe3b9c518...4933ca  12-28 15:01   0.9 s  0.002 WBNB > 369472.3857 羊羊得亿
+ok     M18  0x317f78a0...bd4140  12-28 15:18   0.8 s  0.003 WBNB > 116092.1476 羊光灿烂, on the Flap curve
+ok     M19  0x2f6ede3f...eb7e8d  12-28 15:18   1.5 s  0.003 WBNB > 44561.3105 羊踏马来了
+ok     M20  0x7b4dc6a8...8ee2e2  12-28 20:48   0.9 s  0.003 WBNB > 52541.3670 羊踏马来了
+ok     M21  0x7731d838...ce85cf  12-29 11:44   1.3 s  0.003 WBNB > 394312.1066 榜一, on the Flap curve
+ok     M22  0x55a1575b...94301b  12-29 11:44   0.9 s  0.003 WBNB > 423077.1426 羊头
+ok     M23  0xd44f42e7...2ecf40  12-29 23:32   1.0 s  0.001 WBNB > 171922.01264 PSAIL, on the Flap curve
+ok     M24  0x0ae123ac...042c28  12-30 10:57          0.001 WBNB > 176134.3574 PSAIL, on the Flap curve
 
-S1  Private swap of 1 USDT to BNB
-       https://bscscan.com/tx/0x85924c1edae1826378377acb3916af25661db338e87af4b6d9e5cc34f7ed27fc
-ok     in block 142272948, 2026-12-30 00:37:02 UTC, gas 4501065, sent to the vault
-ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
-ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
-ok     public: 1 USDT went from the vault to the swap contract
-ok     public: 0.002180501817516653 WBNB came back into the vault
-ok     the result is a new private note, encrypted like the other three
-ok     not in the transaction or its events: the test wallet's public address
-ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
-ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
-ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
-
-S2  Private swap of 0.3 UNI to USDT
-       https://bscscan.com/tx/0x4dd2ab90697c6c2c0c05aa61e66e3fd6e6ded4fe19b8256b17ece960b053eecd
-ok     in block 142354943, 2026-12-30 10:52:14 UTC, gas 4605870, sent to the vault
-ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
-ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
-ok     public: 0.3 UNI went from the vault to the swap contract
-ok     public: 1.387770346675543007 USDT came back into the vault
-ok     the result is a new private note, encrypted like the other three
-ok     not in the transaction or its events: the test wallet's public address
-ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
-ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
-ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
-
-M1  Private buy of a meme token on the Flap curve for 0.001 BNB
-       https://bscscan.com/tx/0xd44f42e7c0f7fca2aa37b3f4b2d553cc32f07c6d1692e3a0e17ab472762ecf40
-ok     in block 142264337, 2026-12-29 23:32:26 UTC, gas 4782844, sent to the vault
-ok     public: the sender is the relayer 0x9db0bd5fa1cc3a681cf967db125efc979a8779e2
-ok     public: the network fee, 0.0003 BNB, paid by the vault from a private note
-ok     public: 0.001 WBNB went from the vault to the swap contract
-ok     public: 171922.012643369205141624 PSAIL came back into the vault
-ok     public: the trade went through the Flap curve 0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0
-ok     the result is a new private note, encrypted like the other three
-ok     not in the transaction or its events: the test wallet's public address
-ok     three spend marks are recorded, so these notes cannot be spent again. They do not say which notes they were
-ok     the zero-knowledge proof of 8,000 bytes is valid; with one digit changed it is not
-ok     three ciphertexts of 1,224 bytes, the same in the calldata and in the events
-
-Inside one private transfer: T1, 0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374
+Inside one private transfer: T23, 0x2547450e884b39b391ac2599c015952aad84e1ee377b1af880696ebe6d7cd374
 ok     12,644 bytes of calldata, the three ciphertexts start at bytes 8,804, 10,084, 11,364
 ok     the layout is the one in note-encryption/src: 1 + 32 + 1,088 + 87 + 16 = 1,224 bytes
        ciphertext 1 of 3:
@@ -96,9 +221,9 @@ ok     the layout is the one in note-encryption/src: 1 + 32 + 1,088 + 87 + 16 = 
        bytes 1208 to 1223  authentication tag         7f3d341c...83960f
 ok     each part is the one recorded in results.json
 
-The quantum-resistant part of all 20 notes
-ok     20 ciphertexts, all 1,224 bytes long, all version 2: a payment and change look the same
-ok     X25519 part: 20 different keys, each one a point of Curve25519
-ok     ML-KEM-768 part: the 1,088 bytes fit the rounding of FIPS 203 about 10^55 times better than random bytes
+The quantum-resistant part of all 637 notes
+ok     637 ciphertexts, all 1,224 bytes long, all version 2: a payment and change look the same
+ok     X25519 part: 637 different keys, each one a point of Curve25519
+ok     ML-KEM-768 part: the 257 frequent values make up 30.9% of 489,216 numbers. FIPS 203 gives 30.9%, random bytes give 25.1%
 
-68 checks passed, 0 failed
+1,932 checks passed, 0 failed (5 s)
